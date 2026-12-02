@@ -45,7 +45,7 @@ async def get_temporal_client() -> Client:
 
     # Use API key authentication if provided
     if TEMPORAL_API_KEY:
-        print(f"API key: {TEMPORAL_API_KEY}")
+        print("API key: set (value not logged)")
         return await Client.connect(
             TEMPORAL_ADDRESS,
             namespace=TEMPORAL_NAMESPACE,
